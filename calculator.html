@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./calculator.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="notch">
+        </div>
+        <div class="nav-ul">
+            <nav>
+                <ul>
+                    <a href="#"><li>Calculator</li></a>
+                    <a href="#"><li>Converter</li></a>
+                </ul>
+            </nav>
+        </div>
+        <div class="numbers">
+
+            <div class="display">
+            <input type="text" id="calc-display" readonly>
+            </div>
+            <button onclick="pressKey('AC')" style="color: orangered;">AC</button>
+            <button onclick="pressKey('Del')" style="color: orangered;">Del</button>
+            <button onclick="pressKey('%')" style="color: orangered;">%</button>
+            <button onclick="pressKey('/')" style="color: orangered;">/</button><br>
+            <button onclick="pressKey('7')">7</button>
+            <button onclick="pressKey('8')">8</button>
+            <button onclick="pressKey('9')">9</button>
+            <button onclick="pressKey('*')" style="color: orangered;">X</button><br>
+            <button onclick="pressKey('4')">4</button>
+            <button onclick="pressKey('5')">5</button>
+            <button onclick="pressKey('6')">6</button>
+            <button onclick="pressKey('-')" style="color: orangered;">-</button><br>
+            <button onclick="pressKey('1')">1</button>
+            <button onclick="pressKey('2')">2</button>
+            <button onclick="pressKey('3')">3</button>
+            <button onclick="pressKey('+')" style="color: orangered;">+</button><br>
+            <button onclick="pressKey('0')">0</button>
+            <button onclick="pressKey('.')">.</button>
+            <button onclick="pressKey('=')" style="color: orangered;">=</button>
+
+
+
+
+
+            <div class="navigation-bar">
+
+        </div>
+        </div> 
+        
+    </div>
+    <script src="./calculator.js"></script>
+</body>
+</html>
